@@ -367,10 +367,11 @@ dépôt tiennent aux pages internes du navigateur et aux en-têtes de fichiers :
 | Panneau latéral | `chrome.sidePanel` (Chrome 116+) | même API, même code (Edge 114+, `open()` / `setPanelBehavior()` dès 116) |
 | Store | Chrome Web Store, 5 USD une fois | Microsoft Partner Center, gratuit |
 
-Tout le reste (popup, formulaire, bibliothèque, palette, service worker,
-traductions, polices) est **identique octet pour octet** à
-`linkpocket-chrome-extension`. Toute correction du popup doit être portée des
-deux côtés — voir « Divergence de code » dans `EXTENSIONS.md` du dépôt applicatif.
+En 1.2.1, tout le reste (popup, formulaire, bibliothèque, palette, service
+worker, traductions, polices) était **identique octet pour octet** à
+`linkpocket-chrome-extension`. Depuis, les extensions évoluent séparément
+(chacune son store, sa version, son rythme) : une correction faite ici n'est
+portée sur Chrome que si on le demande, en relisant d'abord le code cible.
 
 Test en local : `edge://extensions` → activer le **Mode développeur** →
 « Charger l'élément décompressé » → sélectionner ce dossier.
